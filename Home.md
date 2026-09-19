@@ -36,6 +36,7 @@ response, err := client.SystemOne(ctx, state, typesafe.Questions{
 | [Questions](Questions) | The noul, choice, and score primitives, their options, and raw questions |
 | [Responses](Responses) | Response accessors and the decoding rules |
 | [Custom Response Models](Custom-Response-Models) | Decoding straight into your own struct with `SystemOneAs` |
+| [CLI](CLI) | The `typesafe` command: install, flags, output formats, exit codes |
 | [Configuration](Configuration) | Client options, environment variables, per-call options |
 | [Retry Policy](Retry-Policy) | Retries, backoff, and the retry budget |
 | [Errors](Errors) | The typed error taxonomy and how to match it |

@@ -5,6 +5,7 @@
 - [Questions](Questions)
 - [Responses](Responses)
 - [Custom Response Models](Custom-Response-Models)
+- [CLI](CLI)
 - [Configuration](Configuration)
 - [Retry Policy](Retry-Policy)
 - [Errors](Errors)
